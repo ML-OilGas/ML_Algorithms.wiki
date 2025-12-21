@@ -12,3 +12,10 @@
 ## فهرست مطالب
 - [رگرسیون خطی ساده](Simple-Linear-Regression)
 - رگرسیون خطی چندگانه (به‌زودی)
+
+---
+
+## Author
+**Arman Mojoodi**
+
+- LinkedIn: https://www.linkedin.com/in/arman-mojoodi
