@@ -10,7 +10,7 @@
 - ارائه مثال‌های قابل اجرا (Python / Colab)
 
 ## فهرست مطالب
-- [رگرسیون خطی ساده](Simple-Linear-Regression)
+- [رگرسیون خطی ساده](https://github.com/ML-OilGas/ML_Algorithms/wiki/Simple%E2%80%90Linear%E2%80%90Regression)
 - رگرسیون خطی چندگانه (به‌زودی)
 
 ---
