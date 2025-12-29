@@ -6,19 +6,21 @@
 ## مدل ریاضی
 مدل به‌صورت زیر تعریف می‌شود:
 
-y = β₀ + β₁ x + ε
+
+$$
+y = \beta_0 + \beta_1 x_1 + \beta_2 x_2 + \cdots + \varepsilon
+$$
 
 که در آن:
-- β₀ عرض از مبدأ
-- β₁ شیب خط
+- β ضرایب مدل
 - ε خطا یا باقیمانده (Residual)
 
 
 ### 📄 آموزش کامل (PDF)
-- [دانلود فایل آموزش رگرسیون خطی](https://github.com/ML-OilGas/ML_Algorithms/tree/main/Linear_Regression/Docs/SimpleLinearRegression.pdf)
+- [دانلود فایل آموزش رگرسیون خطی چندگانه](https://github.com/ML-OilGas/ML_Algorithms/tree/main/Linear_Regression/Docs/MultipleLinearRegression.pdf)
 
 
 ## پیاده‌سازی
 پیاده‌سازی کامل این مثال به‌صورت نوت‌بوک پایتون در لینک زیر در دسترس است:
 
-🔗 [Simple Linear Regression – Colab Notebook](https://github.com/ML-OilGas/ML_Algorithms/tree/main/Linear_Regression/Simple_Regression)
+🔗 [Multiple Linear Regression – Colab Notebook](https://github.com/ML-OilGas/ML_Algorithms/tree/main/Linear_Regression/Multiple_Regression)
