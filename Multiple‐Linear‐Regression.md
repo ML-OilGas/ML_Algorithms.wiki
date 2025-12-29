@@ -8,7 +8,7 @@
 
 
 $$
-y = \beta_0 + \beta_1 x_1 + \beta_2 x_2 + \cdots + \varepsilon
+y = \beta_0 + \beta_1 x_1 + \beta_2 x_2 + \cdots + \varepsilon=\beta_0 +  \sum_{i}^{}\beta_{i}x_{i} + \varepsilon
 $$
 
 که در آن:
