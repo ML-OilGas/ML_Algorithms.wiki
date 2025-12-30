@@ -1,6 +1,7 @@
 
-# Machine Learning Algorithms – Wiki
 
+# Machine Learning Algorithms – Wiki
+<div dir="rtl" align="right">
 این ویکی شامل توضیح مفهومی الگوریتم‌های یادگیری ماشین به‌همراه ارجاع به
 نوت‌بوک‌های اجرایی در ریپوی اصلی است.
 
@@ -14,8 +15,10 @@
 - [رگرسیون خطی چندگانه](https://github.com/ML-OilGas/ML_Algorithms/wiki/Multiple%E2%80%90Linear%E2%80%90Regression)
 - رگرسیون لجستیک (به زودی)
 ---
+</div>
 
 ## Author
 **Arman Mojoodi**
 
 - LinkedIn: https://www.linkedin.com/in/arman-mojoodi
+
