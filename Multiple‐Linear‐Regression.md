@@ -1,3 +1,5 @@
+<div dir="rtl" align="right">
+
 # رگرسیون خطی چندگانه
 
 در رگرسیون خطی چندگانه، هدف مدل‌سازی رابطه بین چند متغیر مستقل و یک متغیر وابسته
@@ -24,3 +26,5 @@ $$
 پیاده‌سازی کامل این مثال به‌صورت نوت‌بوک پایتون در لینک زیر در دسترس است:
 
 🔗 [Multiple Linear Regression – Colab Notebook](https://github.com/ML-OilGas/ML_Algorithms/tree/main/Linear_Regression/Multiple_Regression)
+
+</div>
