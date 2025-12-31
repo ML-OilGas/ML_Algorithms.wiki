@@ -1,4 +1,4 @@
-<div dir="rtl" align="right">
+<div dir="rtl" style="text-align: justify;">
 
 # بررسی داده‌های پرت و تأثیر آن‌ها بر برازش مدل
 
@@ -11,18 +11,20 @@
 به همین دلیل، به‌جای استفاده از باقیمانده‌ی خام، از باقیمانده‌ی Studentized استفاده می‌شود. در این روش، باقیمانده‌ی هر مشاهده بر برآورد انحراف معیار خطای آن تقسیم می‌شود؛ در نتیجه، خطاها به‌صورت نرمال‌شده و قابل مقایسه در می‌آیند. به‌طور تجربی، مشاهده‌هایی که مقدار مطلق باقیمانده‌ی Studentized آن‌ها بزرگ‌تر از ۳ باشد، به‌عنوان داده‌های پرت بالقوه در نظر گرفته می‌شوند (به شکلهای زیر توجه کنید).
 در ادامه، برای روشن‌تر شدن این مفاهیم و نشان دادن تأثیر عملی داده‌های پرت بر برازش مدل، دو متغیر PHIF (تخلخل شکستگی) و VSH (حجم شیل) از دیتاست میدان Volve بررسی شده‌اند. در این مثال‌ها، ابتدا وجود داده‌های پرت با ابزارهای EDA بررسی می‌شود و سپس تأثیر حذف آن‌ها بر معیارهای برازش رگرسیون خطی ساده مورد مقایسه قرار می‌گیرد.
 
- 
-<div dir="rtl" align="left">
 
-<img width="330" height="280" alt="17671623225945485270156614294245" src="https://github.com/user-attachments/assets/ff8569ba-b59e-4475-b913-a975996477ca" />
 
-<img width="340" height="280" alt="17671622163019052689092858213206" src="https://github.com/user-attachments/assets/b839073a-a954-430c-8a55-416037fe049b" />
+<div dir="ltr" align="left">
 
-<img width="250" height="250" alt="17671620918239102449990546706830" src="https://github.com/user-attachments/assets/eec17c98-bdb9-4c3e-a761-3b858ebd5ee6" />
+<div style="display: flex; justify-content: flex-start; gap: 16px; flex-wrap: wrap; margin: 20px 0;">
+  <img width="250" height="250" src="https://github.com/user-attachments/assets/eec17c98-bdb9-4c3e-a761-3b858ebd5ee6" alt="Boxplot PHIF" />
+  <img width="330" height="250" src="https://github.com/user-attachments/assets/b839073a-a954-430c-8a55-416037fe049b"" alt="Residuals PHIF" />
+  <img width="330" height="250" src="https://github.com/user-attachments/assets/ff8569ba-b59e-4475-b913-a975996477ca"" alt="Boxplot VSH" />
 
 </div>
 
-### اجرای آنلاین (Google Colab)
+<div dir="rtl" align="right" style="text-align: justify;">
+
+## اجرای آنلاین (Google Colab)
 
 برای اجرای مستقیم مثالها بدون نیاز به نصب پایتون، از لینک زیر استفاده کنید:
 
