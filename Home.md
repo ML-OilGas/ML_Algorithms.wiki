@@ -13,7 +13,7 @@
 ## فهرست مطالب
 - [رگرسیون خطی ساده](https://github.com/ML-OilGas/ML_Algorithms/wiki/Simple%E2%80%90Linear%E2%80%90Regression)
 - [رگرسیون خطی چندگانه](https://github.com/ML-OilGas/ML_Algorithms/wiki/Multiple%E2%80%90Linear%E2%80%90Regression)
-- رگرسیون لجستیک (به زودی)
+- [رگرسیون لجستیک ](https://github.com/ML-OilGas/ML_Algorithms/wiki/Logistic‐Regression)
 ---
 </div>
 
